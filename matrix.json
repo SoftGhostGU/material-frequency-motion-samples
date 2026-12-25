@@ -1,0 +1,221 @@
+{
+  "browser": "159.0.8154.113",
+  "out": [
+    {
+      "t": "parallel",
+      "n": 1,
+      "id": "A",
+      "stage": 1,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 1",
+      "moves": "1"
+    },
+    {
+      "t": "parallel",
+      "n": 1,
+      "id": "B",
+      "stage": 2,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "2"
+    },
+    {
+      "t": "parallel",
+      "n": 1,
+      "id": "Reload",
+      "stage": 1,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST —",
+      "moves": "0"
+    },
+    {
+      "t": "parallel",
+      "n": 1,
+      "id": "Second",
+      "stage": 2,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "0"
+    },
+    {
+      "t": "parallel",
+      "n": 2,
+      "id": "A",
+      "stage": 1,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 1",
+      "moves": "1"
+    },
+    {
+      "t": "parallel",
+      "n": 2,
+      "id": "B",
+      "stage": 2,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "2"
+    },
+    {
+      "t": "parallel",
+      "n": 2,
+      "id": "Reload",
+      "stage": 1,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST —",
+      "moves": "0"
+    },
+    {
+      "t": "parallel",
+      "n": 2,
+      "id": "Second",
+      "stage": 2,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "0"
+    },
+    {
+      "t": "parallel",
+      "n": 3,
+      "id": "A",
+      "stage": 1,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 1",
+      "moves": "1"
+    },
+    {
+      "t": "parallel",
+      "n": 3,
+      "id": "B",
+      "stage": 2,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "2"
+    },
+    {
+      "t": "parallel",
+      "n": 3,
+      "id": "Reload",
+      "stage": 1,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST —",
+      "moves": "0"
+    },
+    {
+      "t": "parallel",
+      "n": 3,
+      "id": "Second",
+      "stage": 2,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "0"
+    },
+    {
+      "t": "serial",
+      "n": 1,
+      "id": "A",
+      "stage": 1,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 1",
+      "moves": "1"
+    },
+    {
+      "t": "serial",
+      "n": 1,
+      "id": "B",
+      "stage": 2,
+      "done": "2 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "2"
+    },
+    {
+      "t": "serial",
+      "n": 1,
+      "id": "Reload",
+      "stage": 1,
+      "done": "2 / 12 COMPLETE",
+      "best": "BEST 1",
+      "moves": "0"
+    },
+    {
+      "t": "serial",
+      "n": 1,
+      "id": "Second",
+      "stage": 2,
+      "done": "2 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "0"
+    },
+    {
+      "t": "serial",
+      "n": 2,
+      "id": "A",
+      "stage": 1,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 1",
+      "moves": "1"
+    },
+    {
+      "t": "serial",
+      "n": 2,
+      "id": "B",
+      "stage": 2,
+      "done": "2 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "2"
+    },
+    {
+      "t": "serial",
+      "n": 2,
+      "id": "Reload",
+      "stage": 1,
+      "done": "2 / 12 COMPLETE",
+      "best": "BEST 1",
+      "moves": "0"
+    },
+    {
+      "t": "serial",
+      "n": 2,
+      "id": "Second",
+      "stage": 2,
+      "done": "2 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "0"
+    },
+    {
+      "t": "serial",
+      "n": 3,
+      "id": "A",
+      "stage": 1,
+      "done": "1 / 12 COMPLETE",
+      "best": "BEST 1",
+      "moves": "1"
+    },
+    {
+      "t": "serial",
+      "n": 3,
+      "id": "B",
+      "stage": 2,
+      "done": "2 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "2"
+    },
+    {
+      "t": "serial",
+      "n": 3,
+      "id": "Reload",
+      "stage": 1,
+      "done": "2 / 12 COMPLETE",
+      "best": "BEST 1",
+      "moves": "0"
+    },
+    {
+      "t": "serial",
+      "n": 3,
+      "id": "Second",
+      "stage": 2,
+      "done": "2 / 12 COMPLETE",
+      "best": "BEST 2",
+      "moves": "0"
+    }
+  ]
+}
