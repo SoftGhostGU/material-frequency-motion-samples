@@ -1,0 +1,3566 @@
+{
+  "browser": "159.0.8154.113",
+  "viewport": [
+    1024,
+    720
+  ],
+  "original": "fa13bfe3753e350d08a2411ae62a131b90c0a343282e1375873af0ba5fd4eb31",
+  "candidate": "c222ef54771b7ea27a12e02fe0c96890a0ef0d96efaae44b85295fefe94f477c",
+  "runs": [
+    {
+      "variant": "original",
+      "trial": 1,
+      "path": "AAA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Sweep the east cut",
+          "post": {
+            "node": "home",
+            "energy": 0,
+            "log": true,
+            "lit": true,
+            "ending": true,
+            "title": "A bell at the pier",
+            "body": "The beam catches the last marker. The ferry slips inside the harbour as the battery goes dark.",
+            "focus": "a",
+            "beam": 0.78,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 1,
+      "path": "AAB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Keep the light in reserve",
+          "post": {
+            "node": "hold",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+            "focus": "BODY",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "hold",
+        "energy": 2,
+        "log": true,
+        "lit": false,
+        "ending": true,
+        "title": "Two short whistles",
+        "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+        "focus": "BODY",
+        "beam": 0.08,
+        "choices": [
+          "Restart watch ↻"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 1,
+      "path": "ABA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 1,
+      "path": "ABB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "BODY",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "drift",
+        "energy": 1,
+        "log": true,
+        "lit": false,
+        "ending": true,
+        "title": "An empty frequency",
+        "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+        "focus": "BODY",
+        "beam": 0.08,
+        "choices": [
+          "Restart watch ↻"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 1,
+      "path": "BA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 1,
+      "path": "BB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "BODY",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "drift",
+        "energy": 1,
+        "log": false,
+        "lit": false,
+        "ending": true,
+        "title": "An empty frequency",
+        "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+        "focus": "BODY",
+        "beam": 0.08,
+        "choices": [
+          "Restart watch ↻"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 2,
+      "path": "AAA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Sweep the east cut",
+          "post": {
+            "node": "home",
+            "energy": 0,
+            "log": true,
+            "lit": true,
+            "ending": true,
+            "title": "A bell at the pier",
+            "body": "The beam catches the last marker. The ferry slips inside the harbour as the battery goes dark.",
+            "focus": "a",
+            "beam": 0.78,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 2,
+      "path": "AAB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Keep the light in reserve",
+          "post": {
+            "node": "hold",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+            "focus": "BODY",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "hold",
+        "energy": 2,
+        "log": true,
+        "lit": false,
+        "ending": true,
+        "title": "Two short whistles",
+        "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+        "focus": "BODY",
+        "beam": 0.08,
+        "choices": [
+          "Restart watch ↻"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 2,
+      "path": "ABA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 2,
+      "path": "ABB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "BODY",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "drift",
+        "energy": 1,
+        "log": true,
+        "lit": false,
+        "ending": true,
+        "title": "An empty frequency",
+        "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+        "focus": "BODY",
+        "beam": 0.08,
+        "choices": [
+          "Restart watch ↻"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 2,
+      "path": "BA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 2,
+      "path": "BB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "BODY",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "drift",
+        "energy": 1,
+        "log": false,
+        "lit": false,
+        "ending": true,
+        "title": "An empty frequency",
+        "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+        "focus": "BODY",
+        "beam": 0.08,
+        "choices": [
+          "Restart watch ↻"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 3,
+      "path": "AAA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Sweep the east cut",
+          "post": {
+            "node": "home",
+            "energy": 0,
+            "log": true,
+            "lit": true,
+            "ending": true,
+            "title": "A bell at the pier",
+            "body": "The beam catches the last marker. The ferry slips inside the harbour as the battery goes dark.",
+            "focus": "a",
+            "beam": 0.78,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 3,
+      "path": "AAB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Keep the light in reserve",
+          "post": {
+            "node": "hold",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+            "focus": "BODY",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "hold",
+        "energy": 2,
+        "log": true,
+        "lit": false,
+        "ending": true,
+        "title": "Two short whistles",
+        "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+        "focus": "BODY",
+        "beam": 0.08,
+        "choices": [
+          "Restart watch ↻"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 3,
+      "path": "ABA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 3,
+      "path": "ABB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "BODY",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "drift",
+        "energy": 1,
+        "log": true,
+        "lit": false,
+        "ending": true,
+        "title": "An empty frequency",
+        "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+        "focus": "BODY",
+        "beam": 0.08,
+        "choices": [
+          "Restart watch ↻"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 3,
+      "path": "BA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry drops anchor outside the reef. The crossing will have to wait until dawn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "trial": 3,
+      "path": "BB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "BODY",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "drift",
+        "energy": 1,
+        "log": false,
+        "lit": false,
+        "ending": true,
+        "title": "An empty frequency",
+        "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+        "focus": "BODY",
+        "beam": 0.08,
+        "choices": [
+          "Restart watch ↻"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "path": "AAA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Sweep the east cut",
+          "post": {
+            "node": "home",
+            "energy": 0,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "A bell at the pier",
+            "body": "The beam catches the last marker. The ferry slips inside the harbour as the battery goes dark.",
+            "focus": "a",
+            "beam": 0,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "path": "AAB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Keep the light in reserve",
+          "post": {
+            "node": "hold",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry anchors off the east cut. Two cells remain for the dawn crossing.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "path": "ABA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "Your last cell carries the warning. Two whistles answer as the ferry anchors clear of the reef.",
+            "focus": "a",
+            "beam": 0,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "path": "ABB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "path": "BA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "Your last cell carries the warning. Two whistles answer as the ferry anchors clear of the reef.",
+            "focus": "a",
+            "beam": 0,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 1,
+      "path": "BB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "path": "AAA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Sweep the east cut",
+          "post": {
+            "node": "home",
+            "energy": 0,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "A bell at the pier",
+            "body": "The beam catches the last marker. The ferry slips inside the harbour as the battery goes dark.",
+            "focus": "a",
+            "beam": 0,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "path": "AAB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Keep the light in reserve",
+          "post": {
+            "node": "hold",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry anchors off the east cut. Two cells remain for the dawn crossing.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "path": "ABA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "Your last cell carries the warning. Two whistles answer as the ferry anchors clear of the reef.",
+            "focus": "a",
+            "beam": 0,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "path": "ABB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "path": "BA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "Your last cell carries the warning. Two whistles answer as the ferry anchors clear of the reef.",
+            "focus": "a",
+            "beam": 0,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 2,
+      "path": "BB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "path": "AAA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Sweep the east cut",
+          "post": {
+            "node": "home",
+            "energy": 0,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "A bell at the pier",
+            "body": "The beam catches the last marker. The ferry slips inside the harbour as the battery goes dark.",
+            "focus": "a",
+            "beam": 0,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "path": "AAB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Radio the east cut",
+          "post": {
+            "node": "east",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "One light missing",
+            "body": "The ferry turns east. The last marker is out. A full sweep will use the two remaining cells.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Sweep the east cut",
+              "Keep the light in reserve"
+            ]
+          }
+        },
+        {
+          "choice": "Keep the light in reserve",
+          "post": {
+            "node": "hold",
+            "energy": 2,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "The ferry anchors off the east cut. Two cells remain for the dawn crossing.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "path": "ABA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "Your last cell carries the warning. Two whistles answer as the ferry anchors clear of the reef.",
+            "focus": "a",
+            "beam": 0,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "path": "ABB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Read the tide log",
+          "post": {
+            "node": "log",
+            "energy": 3,
+            "log": true,
+            "lit": false,
+            "ending": false,
+            "title": "A note in the margin",
+            "body": "The west bell went silent at dusk. A pencilled arrow marks the east cut. The ferry asks which way to turn.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Radio the east cut",
+              "Trust the main channel"
+            ]
+          }
+        },
+        {
+          "choice": "Trust the main channel",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": true,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": true,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "path": "BA",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Send a warning",
+          "post": {
+            "node": "hold",
+            "energy": 0,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "Two short whistles",
+            "body": "Your last cell carries the warning. Two whistles answer as the ferry anchors clear of the reef.",
+            "focus": "a",
+            "beam": 0,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "trial": 3,
+      "path": "BB",
+      "first": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "steps": [
+        {
+          "choice": "Light the channel now",
+          "post": {
+            "node": "sweep",
+            "energy": 1,
+            "log": false,
+            "lit": true,
+            "ending": false,
+            "title": "A buoy on its side",
+            "body": "The sweep reveals a broken bell buoy. A reef blocks the channel. Only one cell remains.",
+            "focus": "b",
+            "beam": 0.78,
+            "choices": [
+              "Send a warning",
+              "Wait for daylight"
+            ]
+          }
+        },
+        {
+          "choice": "Wait for daylight",
+          "post": {
+            "node": "drift",
+            "energy": 1,
+            "log": false,
+            "lit": false,
+            "ending": true,
+            "title": "An empty frequency",
+            "body": "The current carries the ferry beyond radio range. At dawn the watch changes with no reply.",
+            "focus": "a",
+            "beam": 0.08,
+            "choices": [
+              "Restart watch ↻"
+            ]
+          }
+        }
+      ],
+      "restart": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      },
+      "reset": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false,
+        "title": "The last ferry",
+        "body": "A ferry calls through the static. The main channel is dark. Three cells remain in the lighthouse battery. A full sweep costs two.",
+        "focus": "a",
+        "beam": 0.08,
+        "choices": [
+          "Read the tide log",
+          "Light the channel now"
+        ]
+      }
+    }
+  ]
+}
