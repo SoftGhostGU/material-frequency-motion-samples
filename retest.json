@@ -1,0 +1,98 @@
+{
+  "build": "02e8cf9172e82a8a32fbf83ae1c224815e5ae6cdfb3886ca04bfcc192ce07d97",
+  "runs": [
+    {
+      "trial": 1,
+      "x": 828,
+      "y": 457,
+      "state": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          10,
+          16
+        ],
+        "ok": true,
+        "feedback": "equal"
+      },
+      "restart": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          3,
+          6
+        ],
+        "ok": false,
+        "feedback": "ready"
+      }
+    },
+    {
+      "trial": 2,
+      "x": 828,
+      "y": 457,
+      "state": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          10,
+          16
+        ],
+        "ok": true,
+        "feedback": "equal"
+      },
+      "restart": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          3,
+          6
+        ],
+        "ok": false,
+        "feedback": "ready"
+      }
+    },
+    {
+      "trial": 3,
+      "x": 828,
+      "y": 457,
+      "state": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          10,
+          16
+        ],
+        "ok": true,
+        "feedback": "equal"
+      },
+      "restart": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          3,
+          6
+        ],
+        "ok": false,
+        "feedback": "ready"
+      }
+    }
+  ]
+}

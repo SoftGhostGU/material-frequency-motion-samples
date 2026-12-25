@@ -1,0 +1,906 @@
+{
+  "sha256": "b778db32318c498a47fe6de39a48d58d574520294435cb67fbb7641f6a209e65",
+  "browser": "159.0.8154.113",
+  "viewport": [
+    1024,
+    720
+  ],
+  "runs": [
+    {
+      "mode": "single",
+      "trial": 1,
+      "events": [
+        {
+          "ms": 296.7999999523163,
+          "clickCount": 1,
+          "control": "Play again",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            10,
+            16
+          ],
+          "ok": true,
+          "feedback": "equal",
+          "note": "5/8 = 10/16. Multiply both numbers by 2. All three matched!"
+        }
+      ]
+    },
+    {
+      "mode": "single",
+      "trial": 2,
+      "events": [
+        {
+          "ms": 206.59999990463257,
+          "clickCount": 1,
+          "control": "Play again",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            10,
+            16
+          ],
+          "ok": true,
+          "feedback": "equal",
+          "note": "5/8 = 10/16. Multiply both numbers by 2. All three matched!"
+        }
+      ]
+    },
+    {
+      "mode": "single",
+      "trial": 3,
+      "events": [
+        {
+          "ms": 216.10000002384186,
+          "clickCount": 1,
+          "control": "Play again",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            10,
+            16
+          ],
+          "ok": true,
+          "feedback": "equal",
+          "note": "5/8 = 10/16. Multiply both numbers by 2. All three matched!"
+        }
+      ]
+    },
+    {
+      "mode": "double",
+      "trial": 1,
+      "events": [
+        {
+          "ms": 316.5,
+          "clickCount": 1,
+          "control": "Play again",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            10,
+            16
+          ],
+          "ok": true,
+          "feedback": "equal",
+          "note": "5/8 = 10/16. Multiply both numbers by 2. All three matched!"
+        },
+        {
+          "ms": 472.3000000715256,
+          "clickCount": 2,
+          "control": "Check match →",
+          "x": 828,
+          "y": 457,
+          "stage": 1,
+          "target": [
+            2,
+            3
+          ],
+          "answer": [
+            3,
+            6
+          ],
+          "ok": false,
+          "feedback": "ready",
+          "note": "Compare the right edges before checking your answer."
+        }
+      ]
+    },
+    {
+      "mode": "double",
+      "trial": 2,
+      "events": [
+        {
+          "ms": 297.10000002384186,
+          "clickCount": 1,
+          "control": "Play again",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            10,
+            16
+          ],
+          "ok": true,
+          "feedback": "equal",
+          "note": "5/8 = 10/16. Multiply both numbers by 2. All three matched!"
+        },
+        {
+          "ms": 451.10000002384186,
+          "clickCount": 2,
+          "control": "Check match →",
+          "x": 828,
+          "y": 457,
+          "stage": 1,
+          "target": [
+            2,
+            3
+          ],
+          "answer": [
+            3,
+            6
+          ],
+          "ok": false,
+          "feedback": "ready",
+          "note": "Compare the right edges before checking your answer."
+        }
+      ]
+    },
+    {
+      "mode": "double",
+      "trial": 3,
+      "events": [
+        {
+          "ms": 277.2000000476837,
+          "clickCount": 1,
+          "control": "Play again",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            10,
+            16
+          ],
+          "ok": true,
+          "feedback": "equal",
+          "note": "5/8 = 10/16. Multiply both numbers by 2. All three matched!"
+        },
+        {
+          "ms": 430.2000000476837,
+          "clickCount": 2,
+          "control": "Check match →",
+          "x": 828,
+          "y": 457,
+          "stage": 1,
+          "target": [
+            2,
+            3
+          ],
+          "answer": [
+            3,
+            6
+          ],
+          "ok": false,
+          "feedback": "ready",
+          "note": "Compare the right edges before checking your answer."
+        }
+      ]
+    },
+    {
+      "mode": "wrong",
+      "trial": 1,
+      "events": [
+        {
+          "ms": 298.39999997615814,
+          "clickCount": 1,
+          "control": "Check match →",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            9,
+            16
+          ],
+          "ok": false,
+          "feedback": "short",
+          "note": "Too short. Each green part spans 2 smaller parts. Try adding one."
+        },
+        {
+          "ms": 455.09999990463257,
+          "clickCount": 2,
+          "control": "Check match →",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            9,
+            16
+          ],
+          "ok": false,
+          "feedback": "short",
+          "note": "Too short. Each green part spans 2 smaller parts. Try adding one."
+        }
+      ]
+    },
+    {
+      "mode": "wrong",
+      "trial": 2,
+      "events": [
+        {
+          "ms": 268.60000002384186,
+          "clickCount": 1,
+          "control": "Check match →",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            9,
+            16
+          ],
+          "ok": false,
+          "feedback": "short",
+          "note": "Too short. Each green part spans 2 smaller parts. Try adding one."
+        },
+        {
+          "ms": 422.7999999523163,
+          "clickCount": 2,
+          "control": "Check match →",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            9,
+            16
+          ],
+          "ok": false,
+          "feedback": "short",
+          "note": "Too short. Each green part spans 2 smaller parts. Try adding one."
+        }
+      ]
+    },
+    {
+      "mode": "wrong",
+      "trial": 3,
+      "events": [
+        {
+          "ms": 292.6999999284744,
+          "clickCount": 1,
+          "control": "Check match →",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            9,
+            16
+          ],
+          "ok": false,
+          "feedback": "short",
+          "note": "Too short. Each green part spans 2 smaller parts. Try adding one."
+        },
+        {
+          "ms": 446.39999997615814,
+          "clickCount": 2,
+          "control": "Check match →",
+          "x": 828,
+          "y": 457,
+          "stage": 3,
+          "target": [
+            5,
+            8
+          ],
+          "answer": [
+            9,
+            16
+          ],
+          "ok": false,
+          "feedback": "short",
+          "note": "Too short. Each green part spans 2 smaller parts. Try adding one."
+        }
+      ]
+    }
+  ],
+  "grading": [
+    {
+      "stage": 1,
+      "target": [
+        2,
+        3
+      ],
+      "answer": [
+        0,
+        6
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 1,
+      "target": [
+        2,
+        3
+      ],
+      "answer": [
+        1,
+        6
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 1,
+      "target": [
+        2,
+        3
+      ],
+      "answer": [
+        2,
+        6
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 1,
+      "target": [
+        2,
+        3
+      ],
+      "answer": [
+        3,
+        6
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 1,
+      "target": [
+        2,
+        3
+      ],
+      "answer": [
+        5,
+        6
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 1,
+      "target": [
+        2,
+        3
+      ],
+      "answer": [
+        6,
+        6
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 1,
+      "target": [
+        2,
+        3
+      ],
+      "answer": [
+        4,
+        6
+      ],
+      "ok": true,
+      "feedback": "equal",
+      "message": "2/3 = 4/6. Multiply both numbers by 2.",
+      "expected": "equal"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        0,
+        12
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 3 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        1,
+        12
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 3 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        2,
+        12
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 3 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        3,
+        12
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 3 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        4,
+        12
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 3 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        5,
+        12
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 3 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        6,
+        12
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 3 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        7,
+        12
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 3 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        8,
+        12
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 3 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        10,
+        12
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        11,
+        12
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        12,
+        12
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 2,
+      "target": [
+        3,
+        4
+      ],
+      "answer": [
+        9,
+        12
+      ],
+      "ok": true,
+      "feedback": "equal",
+      "message": "3/4 = 9/12. Multiply both numbers by 3.",
+      "expected": "equal"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        0,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        1,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        2,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        3,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        4,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        5,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        6,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        7,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        8,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        9,
+        16
+      ],
+      "ok": false,
+      "feedback": "short",
+      "message": "Too short. Each green part spans 2 smaller parts. Try adding one.",
+      "expected": "short"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        11,
+        16
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        12,
+        16
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        13,
+        16
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        14,
+        16
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        15,
+        16
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        16,
+        16
+      ],
+      "ok": false,
+      "feedback": "long",
+      "message": "Too long. Count the small parts past the green edge.",
+      "expected": "long"
+    },
+    {
+      "stage": 3,
+      "target": [
+        5,
+        8
+      ],
+      "answer": [
+        10,
+        16
+      ],
+      "ok": true,
+      "feedback": "equal",
+      "message": "5/8 = 10/16. Multiply both numbers by 2. All three matched!",
+      "expected": "equal"
+    }
+  ]
+}
