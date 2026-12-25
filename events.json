@@ -1,0 +1,402 @@
+{
+  "browser": "159.0.8154.113",
+  "rows": [
+    {
+      "id": 0,
+      "action": "Opening board",
+      "clock_ms": 138.8,
+      "before": {
+        "mask": 160,
+        "moves": 0,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 160,
+        "moves": 0,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 0,
+      "stop_frame": 19,
+      "video_ms": 0
+    },
+    {
+      "id": 1,
+      "action": "Turn R5 C2",
+      "x": 116,
+      "y": 413,
+      "clock_ms": 1021.1,
+      "before": {
+        "mask": 160,
+        "moves": 0,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 164,
+        "moves": 1,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 19,
+      "stop_frame": 37,
+      "video_ms": 760
+    },
+    {
+      "id": 2,
+      "action": "Hint",
+      "x": 269,
+      "y": 612,
+      "clock_ms": 1757.8,
+      "before": {
+        "mask": 164,
+        "moves": 1,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 164,
+        "moves": 1,
+        "lit": "0/2",
+        "hint": 0,
+        "won": false,
+        "message": "Turn the highlighted mirror."
+      },
+      "frame": 37,
+      "stop_frame": 56,
+      "video_ms": 1480
+    },
+    {
+      "id": 3,
+      "action": "Undo",
+      "x": 56,
+      "y": 612,
+      "clock_ms": 2505.5,
+      "before": {
+        "mask": 164,
+        "moves": 1,
+        "lit": "0/2",
+        "hint": 0,
+        "won": false,
+        "message": "Turn the highlighted mirror."
+      },
+      "after": {
+        "mask": 160,
+        "moves": 0,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 56,
+      "stop_frame": 74,
+      "video_ms": 2240
+    },
+    {
+      "id": 4,
+      "action": "Turn R1 C1",
+      "x": 63,
+      "y": 202,
+      "clock_ms": 3242,
+      "before": {
+        "mask": 160,
+        "moves": 0,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 161,
+        "moves": 1,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 74,
+      "stop_frame": 93,
+      "video_ms": 2960
+    },
+    {
+      "id": 5,
+      "action": "Turn R3 C6",
+      "x": 327,
+      "y": 307,
+      "clock_ms": 3984.7,
+      "before": {
+        "mask": 161,
+        "moves": 1,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 163,
+        "moves": 2,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 93,
+      "stop_frame": 112,
+      "video_ms": 3720
+    },
+    {
+      "id": 6,
+      "action": "Reset",
+      "x": 130,
+      "y": 612,
+      "clock_ms": 4726.9,
+      "before": {
+        "mask": 163,
+        "moves": 2,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 160,
+        "moves": 0,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 112,
+      "stop_frame": 131,
+      "video_ms": 4480
+    },
+    {
+      "id": 7,
+      "action": "Turn R1 C1",
+      "x": 63,
+      "y": 202,
+      "clock_ms": 5484,
+      "before": {
+        "mask": 160,
+        "moves": 0,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 161,
+        "moves": 1,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 131,
+      "stop_frame": 149,
+      "video_ms": 5240
+    },
+    {
+      "id": 8,
+      "action": "Turn R3 C6",
+      "x": 327,
+      "y": 307,
+      "clock_ms": 6219.3,
+      "before": {
+        "mask": 161,
+        "moves": 1,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 163,
+        "moves": 2,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 149,
+      "stop_frame": 168,
+      "video_ms": 5960
+    },
+    {
+      "id": 9,
+      "action": "Turn R3 C1",
+      "x": 63,
+      "y": 307,
+      "clock_ms": 6959.3,
+      "before": {
+        "mask": 163,
+        "moves": 2,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 171,
+        "moves": 3,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 168,
+      "stop_frame": 186,
+      "video_ms": 6720
+    },
+    {
+      "id": 10,
+      "action": "Turn R1 C5",
+      "x": 274,
+      "y": 202,
+      "clock_ms": 7715.3,
+      "before": {
+        "mask": 171,
+        "moves": 3,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 139,
+        "moves": 4,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 186,
+      "stop_frame": 205,
+      "video_ms": 7440
+    },
+    {
+      "id": 11,
+      "action": "Turn R5 C4",
+      "x": 221,
+      "y": 413,
+      "clock_ms": 8448,
+      "before": {
+        "mask": 139,
+        "moves": 4,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 203,
+        "moves": 5,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 205,
+      "stop_frame": 223,
+      "video_ms": 8200
+    },
+    {
+      "id": 12,
+      "action": "Turn R4 C5",
+      "x": 274,
+      "y": 360,
+      "clock_ms": 9192.5,
+      "before": {
+        "mask": 203,
+        "moves": 5,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 75,
+        "moves": 6,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 223,
+      "stop_frame": 241,
+      "video_ms": 8920
+    },
+    {
+      "id": 13,
+      "action": "Turn R3 C4",
+      "x": 221,
+      "y": 307,
+      "clock_ms": 9929.2,
+      "before": {
+        "mask": 75,
+        "moves": 6,
+        "lit": "0/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 331,
+        "moves": 7,
+        "lit": "1/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "frame": 241,
+      "stop_frame": 260,
+      "video_ms": 9640
+    },
+    {
+      "id": 14,
+      "action": "Turn R1 C6",
+      "x": 327,
+      "y": 202,
+      "clock_ms": 10677.3,
+      "before": {
+        "mask": 331,
+        "moves": 7,
+        "lit": "1/2",
+        "hint": -1,
+        "won": false,
+        "message": "Both beams must connect at the same time."
+      },
+      "after": {
+        "mask": 843,
+        "moves": 8,
+        "lit": "2/2",
+        "hint": -1,
+        "won": true,
+        "message": "Perfect route."
+      },
+      "frame": 260,
+      "stop_frame": 302,
+      "video_ms": 10400
+    }
+  ],
+  "build": "75519bd533531d02def2e9f139e97b6076113899",
+  "stage": 12,
+  "fps": 25,
+  "frames": 302,
+  "viewport": [
+    390,
+    844
+  ],
+  "video_sha256": "b3c25e2c6d535f09edaf5fa20fd0e10182eb005140a9902674db499004abd3d6"
+}
