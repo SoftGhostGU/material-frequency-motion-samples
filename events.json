@@ -1,0 +1,251 @@
+{
+  "size": {
+    "width": 1024,
+    "height": 720
+  },
+  "rows": [
+    {
+      "id": 0,
+      "action": "Start",
+      "before": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false
+      },
+      "clock_ms": 123,
+      "after": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false
+      },
+      "frame": 0,
+      "stop_frame": 31,
+      "video_ms": 0
+    },
+    {
+      "id": 1,
+      "action": "Light the channel now",
+      "x": 739,
+      "y": 522,
+      "before": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false
+      },
+      "clock_ms": 1589,
+      "after": {
+        "node": "sweep",
+        "energy": 1,
+        "log": false,
+        "lit": true,
+        "ending": false
+      },
+      "frame": 31,
+      "stop_frame": 114,
+      "video_ms": 1240
+    },
+    {
+      "id": 2,
+      "action": "Send a warning",
+      "x": 284,
+      "y": 522,
+      "before": {
+        "node": "sweep",
+        "energy": 1,
+        "log": false,
+        "lit": true,
+        "ending": false
+      },
+      "clock_ms": 4927,
+      "after": {
+        "node": "hold",
+        "energy": 0,
+        "log": false,
+        "lit": false,
+        "ending": true
+      },
+      "frame": 114,
+      "stop_frame": 198,
+      "video_ms": 4560
+    },
+    {
+      "id": 3,
+      "action": "Restart watch \u21bb",
+      "x": 284,
+      "y": 523,
+      "before": {
+        "node": "hold",
+        "energy": 0,
+        "log": false,
+        "lit": false,
+        "ending": true
+      },
+      "clock_ms": 8281,
+      "after": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false
+      },
+      "frame": 198,
+      "stop_frame": 281,
+      "video_ms": 7920
+    },
+    {
+      "id": 4,
+      "action": "Read the tide log",
+      "x": 284,
+      "y": 522,
+      "before": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false
+      },
+      "clock_ms": 11610,
+      "after": {
+        "node": "log",
+        "energy": 3,
+        "log": true,
+        "lit": false,
+        "ending": false
+      },
+      "frame": 281,
+      "stop_frame": 364,
+      "video_ms": 11240
+    },
+    {
+      "id": 5,
+      "action": "Radio the east cut",
+      "x": 284,
+      "y": 522,
+      "before": {
+        "node": "log",
+        "energy": 3,
+        "log": true,
+        "lit": false,
+        "ending": false
+      },
+      "clock_ms": 14944,
+      "after": {
+        "node": "east",
+        "energy": 2,
+        "log": true,
+        "lit": false,
+        "ending": false
+      },
+      "frame": 364,
+      "stop_frame": 448,
+      "video_ms": 14560
+    },
+    {
+      "id": 6,
+      "action": "Sweep the east cut",
+      "x": 284,
+      "y": 522,
+      "before": {
+        "node": "east",
+        "energy": 2,
+        "log": true,
+        "lit": false,
+        "ending": false
+      },
+      "clock_ms": 18283,
+      "after": {
+        "node": "home",
+        "energy": 0,
+        "log": true,
+        "lit": true,
+        "ending": true
+      },
+      "frame": 448,
+      "stop_frame": 531,
+      "video_ms": 17920
+    },
+    {
+      "id": 7,
+      "action": "Restart watch \u21bb",
+      "x": 284,
+      "y": 523,
+      "before": {
+        "node": "home",
+        "energy": 0,
+        "log": true,
+        "lit": true,
+        "ending": true
+      },
+      "clock_ms": 21612,
+      "after": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false
+      },
+      "frame": 531,
+      "stop_frame": 614,
+      "video_ms": 21240
+    },
+    {
+      "id": 8,
+      "action": "Light the channel now",
+      "x": 739,
+      "y": 522,
+      "before": {
+        "node": "start",
+        "energy": 3,
+        "log": false,
+        "lit": false,
+        "ending": false
+      },
+      "clock_ms": 24931,
+      "after": {
+        "node": "sweep",
+        "energy": 1,
+        "log": false,
+        "lit": true,
+        "ending": false
+      },
+      "frame": 614,
+      "stop_frame": 697,
+      "video_ms": 24560
+    },
+    {
+      "id": 9,
+      "action": "Wait for daylight",
+      "x": 739,
+      "y": 522,
+      "before": {
+        "node": "sweep",
+        "energy": 1,
+        "log": false,
+        "lit": true,
+        "ending": false
+      },
+      "clock_ms": 28261,
+      "after": {
+        "node": "drift",
+        "energy": 1,
+        "log": false,
+        "lit": false,
+        "ending": true
+      },
+      "frame": 697,
+      "stop_frame": 874,
+      "video_ms": 27880
+    }
+  ],
+  "browser": "159.0.8154.113",
+  "build": "fa13bfe3753e350d08a2411ae62a131b90c0a343282e1375873af0ba5fd4eb31",
+  "fps": 25,
+  "frames": 874,
+  "sha256": "822e8db91b026ddb97b36cd63e6aefc353b51f468574db12e2c3de5d5d6775a5"
+}
