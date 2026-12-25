@@ -1,0 +1,479 @@
+{
+  "size": {
+    "width": 1024,
+    "height": 720
+  },
+  "rows": [
+    {
+      "id": 0,
+      "action": "Start",
+      "before": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          3,
+          6
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "clock_ms": 126,
+      "after": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          3,
+          6
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "frame": 0,
+      "stop_frame": 32,
+      "video_ms": 0
+    },
+    {
+      "id": 1,
+      "action": "Check match \u2192",
+      "x": 828,
+      "y": 457,
+      "before": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          3,
+          6
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "clock_ms": 1566,
+      "after": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          3,
+          6
+        ],
+        "ok": false,
+        "feedback": "short"
+      },
+      "frame": 32,
+      "stop_frame": 63,
+      "video_ms": 1280
+    },
+    {
+      "id": 2,
+      "action": "+ \u00a0 One part",
+      "x": 491,
+      "y": 457,
+      "before": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          3,
+          6
+        ],
+        "ok": false,
+        "feedback": "short"
+      },
+      "clock_ms": 2777,
+      "after": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          4,
+          6
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "frame": 63,
+      "stop_frame": 93,
+      "video_ms": 2520
+    },
+    {
+      "id": 3,
+      "action": "Check match \u2192",
+      "x": 828,
+      "y": 457,
+      "before": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          4,
+          6
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "clock_ms": 3995,
+      "after": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          4,
+          6
+        ],
+        "ok": true,
+        "feedback": "equal"
+      },
+      "frame": 93,
+      "stop_frame": 124,
+      "video_ms": 3720
+    },
+    {
+      "id": 4,
+      "action": "Next challenge \u2192",
+      "x": 819,
+      "y": 457,
+      "before": {
+        "stage": 1,
+        "target": [
+          2,
+          3
+        ],
+        "answer": [
+          4,
+          6
+        ],
+        "ok": true,
+        "feedback": "equal"
+      },
+      "clock_ms": 5209,
+      "after": {
+        "stage": 2,
+        "target": [
+          3,
+          4
+        ],
+        "answer": [
+          10,
+          12
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "frame": 124,
+      "stop_frame": 154,
+      "video_ms": 4960
+    },
+    {
+      "id": 5,
+      "action": "Check match \u2192",
+      "x": 828,
+      "y": 457,
+      "before": {
+        "stage": 2,
+        "target": [
+          3,
+          4
+        ],
+        "answer": [
+          10,
+          12
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "clock_ms": 6417,
+      "after": {
+        "stage": 2,
+        "target": [
+          3,
+          4
+        ],
+        "answer": [
+          10,
+          12
+        ],
+        "ok": false,
+        "feedback": "long"
+      },
+      "frame": 154,
+      "stop_frame": 184,
+      "video_ms": 6160
+    },
+    {
+      "id": 6,
+      "action": "\u2212 \u00a0 One part",
+      "x": 175,
+      "y": 457,
+      "before": {
+        "stage": 2,
+        "target": [
+          3,
+          4
+        ],
+        "answer": [
+          10,
+          12
+        ],
+        "ok": false,
+        "feedback": "long"
+      },
+      "clock_ms": 7615,
+      "after": {
+        "stage": 2,
+        "target": [
+          3,
+          4
+        ],
+        "answer": [
+          9,
+          12
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "frame": 184,
+      "stop_frame": 214,
+      "video_ms": 7360
+    },
+    {
+      "id": 7,
+      "action": "Check match \u2192",
+      "x": 828,
+      "y": 457,
+      "before": {
+        "stage": 2,
+        "target": [
+          3,
+          4
+        ],
+        "answer": [
+          9,
+          12
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "clock_ms": 8824,
+      "after": {
+        "stage": 2,
+        "target": [
+          3,
+          4
+        ],
+        "answer": [
+          9,
+          12
+        ],
+        "ok": true,
+        "feedback": "equal"
+      },
+      "frame": 214,
+      "stop_frame": 244,
+      "video_ms": 8560
+    },
+    {
+      "id": 8,
+      "action": "Next challenge \u2192",
+      "x": 819,
+      "y": 457,
+      "before": {
+        "stage": 2,
+        "target": [
+          3,
+          4
+        ],
+        "answer": [
+          9,
+          12
+        ],
+        "ok": true,
+        "feedback": "equal"
+      },
+      "clock_ms": 10034,
+      "after": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          7,
+          16
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "frame": 244,
+      "stop_frame": 275,
+      "video_ms": 9760
+    },
+    {
+      "id": 9,
+      "action": "+ \u00a0 One part",
+      "x": 491,
+      "y": 457,
+      "before": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          7,
+          16
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "clock_ms": 11255,
+      "after": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          8,
+          16
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "frame": 275,
+      "stop_frame": 305,
+      "video_ms": 11000
+    },
+    {
+      "id": 10,
+      "action": "+ \u00a0 One part",
+      "x": 491,
+      "y": 457,
+      "before": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          8,
+          16
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "clock_ms": 12458,
+      "after": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          9,
+          16
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "frame": 305,
+      "stop_frame": 335,
+      "video_ms": 12200
+    },
+    {
+      "id": 11,
+      "action": "+ \u00a0 One part",
+      "x": 491,
+      "y": 457,
+      "before": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          9,
+          16
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "clock_ms": 13666,
+      "after": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          10,
+          16
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "frame": 335,
+      "stop_frame": 365,
+      "video_ms": 13400
+    },
+    {
+      "id": 12,
+      "action": "Check match \u2192",
+      "x": 828,
+      "y": 457,
+      "before": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          10,
+          16
+        ],
+        "ok": false,
+        "feedback": "ready"
+      },
+      "clock_ms": 14871,
+      "after": {
+        "stage": 3,
+        "target": [
+          5,
+          8
+        ],
+        "answer": [
+          10,
+          16
+        ],
+        "ok": true,
+        "feedback": "equal"
+      },
+      "frame": 365,
+      "stop_frame": 435,
+      "video_ms": 14600
+    }
+  ],
+  "browser": "159.0.8154.113",
+  "build": "b778db32318c498a47fe6de39a48d58d574520294435cb67fbb7641f6a209e65",
+  "fps": 25,
+  "frames": 435,
+  "sha256": "b70d0ad905fcb635bb1dd44a48f14b68f966e48e4a0133326023ef1c65bba063"
+}
